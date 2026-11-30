@@ -10,11 +10,11 @@
   },
   {
     "id": 2,
-    "name": "Sumaq",
-    "address": "3920 Eglinton Ave W #25",
-    "image": "images/sumac.webp",
-    "phone": "(905) 569-1888",
-    "website": "https://sumaqrestaurant.ca/",
+    "name": "Mermaid Boil",
+    "address": "4700 Ridgeway Dr #73",
+    "image": "images/mermaidBoil.jpg",
+    "phone": "(905) 569-8388",
+    "website": "https://mermaidboil.com/",
     "category": "Middle Eastern"
   },
   {
@@ -55,12 +55,12 @@
   },
   {
     "id": 7,
-    "name": "Chai Pani",
-    "address": "3920 Eglinton Ave W #34",
-    "image": "images/chaipani.jpg",
-    "phone": "(905) 828-0662",
-    "website": "https://www.chaipanistreetary.com/",
-    "category": "Desi"
+    "name": "Dolmaz",
+    "address": "3870 Eglinton Ave W #52",
+    "image": "images/dolmaz.jpg",
+    "phone": "(905) 569-0999",
+    "website": "https://dolmaz.ca/",
+    "category": "Middle Eastern"
   },
   {
     "id": 8,
@@ -154,12 +154,11 @@
   },
   {
     "id": 18,
-    "name": "Honey Teapresso",
-    "address": "3700 Eglinton Ave W #60",
-    "image": "images/honeyTeaEspresso.jpg",
-    "phone": "(905) 606-2200",
-    "website": "http://www.honeyteapresso.com/",
-    "category": "Cafe"
+    "name": "Farooj Abo Alabed",
+    "address": "4700 Ridgeway Dr #74",
+    "image": "images/faroojAboAlabed.jpg",
+    "website": "https://www.faroojaboalabed.ca/",
+    "category": "Middle Eastern"
   },
   {
     "id": 19,
@@ -199,12 +198,13 @@
   },
   {
     "id": 23,
-    "name": "Mermaid Boil",
-    "address": "4700 Ridgeway Dr #73",
-    "image": "images/mermaidBoil.jpg",
-    "phone": "(905) 569-8388",
-    "website": "https://mermaidboil.com/",
+    "name": "Sumaq",
+    "address": "3920 Eglinton Ave W #25",
+    "image": "images/sumac.webp",
+    "phone": "(905) 569-1888",
+    "website": "https://sumaqrestaurant.ca/",
     "category": "Middle Eastern"
+
   },
   {
     "id": 24,
@@ -246,7 +246,7 @@
     "id": 28,
     "name": "Mithai Master",
     "address": "3910 Eglinton Ave W #40",
-    "image": "images/mithai-master.jpg",
+    "image": "images/mithaiMaster.jpg",
     "phone": "(905) 828-0556",
     "website": "https://mithai-master.dinenivo.com/menu",
     "category": "Dessert"
@@ -273,7 +273,7 @@
     "id": 31,
     "name": "Butt Karahi",
     "address": "3960 Eglinton Ave W #15",
-    "image": "images/ButtKarahi.jpg",
+    "image": "images/buttKarahi.webp",
     "phone": "(905) 607-2626",
     "website": "https://buttkarahi.com/ridgeway",
     "category": "Desi"
@@ -282,7 +282,7 @@
     "id": 32,
     "name": "Spice Villa",
     "address": "3960 Eglinton Ave W #18",
-    "image": "images/SpiceVilla.jpg",
+    "image": "images/spillaVilla.jpg",
     "phone": "(905) 607-6333",
     "website": "https://www.spicevillamissisauga.com/",
     "category": "Desi"
@@ -300,7 +300,7 @@
     "id": 34,
     "name": "Mountain Burger",
     "address": "3960 Eglinton Ave W #20",
-    "image": "images/MountainBurger.jpg",
+    "image": "images/mountainBurger.jpg",
     "phone": "(905) 820-6377",
     "website": "https://mountainburger.ca/",
     "category": "American"
@@ -316,12 +316,12 @@
   },
   {
     "id": 36,
-    "name": "DOLMAZ",
-    "address": "3870 Eglinton Ave W #52",
-    "image": "images/dolmaz.jpg",
-    "phone": "(905) 569-0999",
-    "website": "https://dolmaz.ca/",
-    "category": "Middle Eastern"
+    "name": "Chai Pani",
+    "address": "3920 Eglinton Ave W #34",
+    "image": "images/chaipani.jpg",
+    "phone": "(905) 828-0662",
+    "website": "https://www.chaipanistreetary.com/",
+    "category": "Desi"
   },
   {
     "id": 37,
@@ -361,12 +361,12 @@
   },
   {
     "id": 41,
-    "name": "Al-Bassam Roastery",
-    "address": "3525 Odyssey Dr #43",
-    "image": "images/alBassam.jpg",
-    "phone": "(647) 550-2019",
-    "website": "https://albassam.ca/",
-    "category": "Cafe"
+    "name": "Boardwalk Burgers",
+    "address": "3525 Platinum Dr #124",
+    "image": "images/Boardwalk.jpg",
+    "phone": "(905) 608-0007",
+    "website": "https://www.boardwalkburgers.ca/",
+    "category": "American"
   },
   {
     "id": 42,
@@ -451,12 +451,12 @@
   },
   {
     "id": 51,
-    "name": "Chef's Shawarma",
-    "address": "3535 Odyssey Dr #84",
-    "image": "images/chefsShawarma.jpg",
-    "phone": "(905) 569-8788",
-    "website": "https://chefs-shawarma.ca/",
-    "category": "Middle Eastern"
+    "name": "Fusion Flo",
+    "address": "3525 Platinum Dr #106",
+    "image": "images/FusionFlo.jpg",
+    "phone": "905) 607-1615",
+    "website": "https://fusionflo.ca/",
+    "category": "Lounge"
   },
   {
     "id": 52,
@@ -552,7 +552,7 @@
     "id": 62,
     "name": "Kababko Iraqi Grill",
     "address": "3460 Platinum Dr #29",
-    "image": "images/Kababko.jpg",
+    "image": "images/Kababko.webp",
     "phone": "(905) 607-8607",
     "website": "https://kababko.ca/",
     "category": "Middle Eastern"
@@ -561,7 +561,7 @@
     "id": 63,
     "name": "The Dough Diaries",
     "address": "3535 Odyssey Dr #90",
-    "image": "images/DoughStory.jpg",
+    "image": "images/DoughStory3.jpg",
     "phone": "(437) 980-2700",
     "website": "https://thedoughdiaries.ca/",
     "category": "Cafe"
@@ -723,7 +723,7 @@
     "id": 81,
     "name": "Karachi Hotspot",
     "address": "3525 Platinum Dr #115",
-    "image": "images/KarachiHotspot.jpg",
+    "image": "images/KarachiHotspot.webp",
     "phone": "(437) 564-5359",
     "website": "https://karachihotspot.com/",
     "category": "Desi"
@@ -766,11 +766,12 @@
   },
   {
     "id": 86,
-    "name": "Farooj Abo Alabed",
-    "address": "4700 Ridgeway Dr #74",
-    "image": "images/faroojAboAlabed.jpg",
-    "website": "https://www.faroojaboalabed.ca/",
-    "category": "Middle Eastern"
+    "name": "Honey Teapresso",
+    "address": "3700 Eglinton Ave W #60",
+    "image": "images/honeyTeaEspresso.jpg",
+    "phone": "(905) 606-2200",
+    "website": "http://www.honeyteapresso.com/",
+    "category": "Cafe"
   },
   {
     "id": 87,
@@ -893,36 +894,10 @@
     "id": 100,
     "name": "Banz Cake",
     "address": "3480 Platinum Dr #106",
-    "image": "images/BanzCake.jpg",
+    "image": "images/BanzCake.webp",
     "phone": "(905) 569-7666",
     "website": "https://www.banzcake.ca/",
     "category": "Dessert"
-  },
-  {
-    "id": 101,
-    "name": "Fusion Flo",
-    "address": "3525 Platinum Dr #106",
-    "image": "images/FusionFlo.jpg",
-    "phone": "(905) 607-0045",
-    "website": "https://fusionflo.ca/",
-    "category": "Fusion"
-  },
-  {
-    "id": 102,
-    "name": "BADAMI Sweets + Cuisine",
-    "address": "3525 Platinum Dr #120",
-    "image": "images/Badami.jpg",
-    "phone": "(905) 569-1133",
-    "website": "TO CONFIRM",
-    "category": "Desi"
-  },
-  {
-    "id": 103,
-    "name": "Boardwalk Burgers",
-    "address": "3525 Platinum Dr #124",
-    "image": "images/BoardwalkBurgers.jpg",
-    "phone": "(905) 608-0007",
-    "website": "https://www.boardwalkburgers.ca/",
-    "category": "American"
   }
+
 ]
