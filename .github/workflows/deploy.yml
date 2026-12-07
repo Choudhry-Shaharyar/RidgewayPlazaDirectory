@@ -20,6 +20,10 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: ./ridgeway-plaza-app
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -29,6 +33,7 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: ridgeway-plaza-app/package-lock.json
 
       - name: Install dependencies
         run: npm ci
@@ -42,7 +47,7 @@ jobs:
       - name: Upload production build
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./build
+          path: ./ridgeway-plaza-app/build
 
       - name: Deploy to GitHub Pages
         id: deployment
