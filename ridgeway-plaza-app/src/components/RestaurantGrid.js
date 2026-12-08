@@ -44,11 +44,11 @@ function RestaurantGrid() {
       });
   }, []);
 
-  const cuisines = ['All Categories', 'Afghan', 'African', 'American', 'Cafe', 'Caribbean', 'Chinese', 'Desi', 'Dessert', 'Lounge', 'Mexican', 'Middle Eastern', 'Peruvian'];
+  const cuisines = ['All Categories', 'Afghan', 'American', 'Cafe', 'Chinese', 'Desi', 'Dessert', 'Lounge', 'Mexican', 'Middle Eastern', 'Peruvian', 'Somali'];
 
   const filteredRestaurants = restaurants.filter(restaurant => {
     const matchesSearchTerm = searchTerm.length === 0 || restaurant.name.toLowerCase().includes(searchTerm.toLowerCase());
-    const matchesCuisine = selectedCuisine === '' || selectedCuisine === 'All Categories' || restaurant.category.toLowerCase().includes(selectedCuisine.toLowerCase());
+    const matchesCuisine = selectedCuisine === '' || selectedCuisine === 'All Categories' || restaurant.category.toLowerCase() === selectedCuisine.toLowerCase();
     return matchesSearchTerm && matchesCuisine;
   });
 
