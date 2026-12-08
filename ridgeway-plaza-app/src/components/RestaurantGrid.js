@@ -44,7 +44,7 @@ function RestaurantGrid() {
       });
   }, []);
 
-  const cuisines = ['All Categories', 'Afghan', 'American', 'Cafe', 'Chinese', 'Desi', 'Dessert', 'Lounge', 'Mexican', 'Middle Eastern', 'Peruvian', 'Somali'];
+  const cuisines = ['All Categories', 'Afghan', 'American', 'Cafe', 'Chinese', 'Dessert', 'Lounge', 'Mexican', 'Middle Eastern', 'Peruvian', 'Somali', 'South Asian'];
 
   const filteredRestaurants = restaurants.filter(restaurant => {
     const matchesSearchTerm = searchTerm.length === 0 || restaurant.name.toLowerCase().includes(searchTerm.toLowerCase());
