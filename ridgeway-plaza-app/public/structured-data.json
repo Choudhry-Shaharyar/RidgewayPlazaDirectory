@@ -6,9 +6,14 @@
             "@id": "https://www.ridgewayplazaeats.com/#website",
             "url": "https://www.ridgewayplazaeats.com",
             "name": "Ridgeway Plaza Eats",
-            "description": "Restaurant directory for Ridgeway Plaza in Mississauga. On-site search is not a URL query.",
+            "description": "Restaurant directory for Ridgeway Plaza in Mississauga",
             "publisher": {
                 "@id": "https://www.ridgewayplazaeats.com/#organization"
+            },
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://www.ridgewayplazaeats.com/?search={search_term_string}",
+                "query-input": "required name=search_term_string"
             }
         },
         {
@@ -34,7 +39,7 @@
                 "Erin Mills Centre",
                 "Ridgeway Plaza Mississauga"
             ],
-            "description": "A food destination with 100 restaurants in Mississauga, Ontario, Canada.",
+            "description": "A premier food destination featuring over 70 restaurants in Mississauga, Ontario, Canada.",
             "url": "https://www.ridgewayplazaeats.com",
             "address": {
                 "@type": "PostalAddress",
@@ -66,7 +71,7 @@
             "@type": "ItemList",
             "name": "Restaurants at Ridgeway Plaza",
             "description": "Directory of restaurants at Ridgeway Plaza in Mississauga",
-            "numberOfItems": 100,
+            "numberOfItems": 70,
             "itemListElement": [
                 {
                     "@type": "ListItem",

@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://www.ridgewayplazaeats.com" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffb50d" />
+  <meta name="theme-color" content="#000000" />
 
   <!-- Primary SEO Tags -->
   <title>Ridgeway Plaza Directory | 100+ Restaurants in Erin Mills, Mississauga</title>
@@ -33,7 +33,6 @@
   <meta property="og:image" content="https://www.ridgewayplazaeats.com/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Ridgeway Plaza directory: 100 restaurants in Mississauga" />
   <meta property="og:locale" content="en_CA" />
 
   <!-- Twitter Card -->
@@ -42,65 +41,17 @@
   <meta name="twitter:title" content="Ridgeway Plaza Directory | 100+ Restaurants" />
   <meta name="twitter:description"
     content="Explore 100+ restaurants at Ridgeway Plaza in Erin Mills, Mississauga. Find halal dining and diverse cuisines." />
-  <meta name="twitter:image" content="https://www.ridgewayplazaeats.com/og-image.jpg" />
-  <meta name="twitter:image:alt" content="Ridgeway Plaza directory: 100 restaurants in Mississauga" />
+  <meta name="twitter:image" content="https://www.ridgewayplazaeats.com/twitter-card.jpg" />
 
   <!-- Google Adsense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7823976092373413"
     crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-7823976092373413">
 
-  <!-- Nunito is self-hosted and preloaded (39KB, ahead of the JS bundle).
-       Text stays on the size-adjusted fallback unless this script sees
-       the face status "loaded" before the h1 is painted. It will not
-       swap after that. document.fonts.check() reports true before the
-       file arrives, so it cannot be used for the gate.
-       The old Google CSS loaded on a second request with display:swap
-       and only weights 400 and 700, so the 800 title synthesized bold. -->
+  <!-- Self-hosted Nunito (weights 400–800). Preloaded so the title does not
+       paint in a fallback face and then swap. Metrics match the previous
+       size-adjusted Arial fallback; Nunito stays the first family. -->
   <link rel="preload" href="%PUBLIC_URL%/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="%PUBLIC_URL%/images/background_image.webp" as="image" fetchpriority="high">
-  <script>
-    (function () {
-      var root = document.documentElement;
-      if (!document.fonts) {
-        root.classList.add("nunito-ready");
-        return;
-      }
-      var locked = false;
-      function loaded() {
-        var faces = document.fonts;
-        if (!faces.forEach && !faces[Symbol.iterator]) return false;
-        var found = false;
-        faces.forEach(function (face) {
-          if (face.family === "Nunito" && face.status === "loaded") found = true;
-        });
-        return found;
-      }
-      function consider() {
-        if (!locked && loaded()) root.classList.add("nunito-ready");
-      }
-      consider();
-      document.fonts.addEventListener("loadingdone", consider);
-      var poll = setInterval(consider, 16);
-      function lock() {
-        consider();
-        locked = true;
-        clearInterval(poll);
-      }
-      var observer = new MutationObserver(function () {
-        if (document.querySelector("h1")) {
-          observer.disconnect();
-          requestAnimationFrame(lock);
-        }
-      });
-      observer.observe(root, { childList: true, subtree: true });
-      setTimeout(function () {
-        locked = true;
-        clearInterval(poll);
-        observer.disconnect();
-      }, 8000);
-    })();
-  </script>
   <style>
     @font-face {
       font-family: "Nunito";
@@ -111,7 +62,6 @@
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
     }
 
-    /* Size-adjusted Arial so a missed optional load keeps the title's box. */
     @font-face {
       font-family: "Nunito Fallback";
       src: local("Arial");
@@ -119,16 +69,6 @@
       ascent-override: 83.79%;
       descent-override: 29.25%;
       line-gap-override: 0%;
-    }
-
-    .landing-page {
-      background-image:
-        linear-gradient(135deg,
-          rgba(252, 182, 0, 0.7) 0%,
-          rgba(245, 158, 11, 0.55) 30%,
-          rgba(139, 92, 42, 0.5) 70%,
-          rgba(70, 45, 20, 0.65) 100%),
-        url("%PUBLIC_URL%/images/background_image.webp");
     }
   </style>
 
@@ -142,7 +82,7 @@
       "@type": "ShoppingCenter",
       "name": "Ridgeway Plaza",
       "alternateName": "Erin Mills Centre",
-      "description": "A food destination with 100 restaurants in Mississauga, Ontario.",
+      "description": "A premier food destination featuring over 70 restaurants in Mississauga, Ontario.",
       "url": "https://www.ridgewayplazaeats.com",
       "address": {
         "@type": "PostalAddress",

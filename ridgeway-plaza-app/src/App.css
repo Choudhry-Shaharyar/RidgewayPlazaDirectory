@@ -13,30 +13,16 @@
   }
 }
 
-/* Bootstrap reboot sets body { background: #fff } and loads after index.css,
-   so this rule has to live here. Anchor ads pad the body; Safari fills that
-   padding and any overscroll with the body background. */
+/* Bootstrap reboot sets body to white and loads after index.css.
+   The hero image still paints the page; this only colors the canvas
+   Safari shows when an anchor ad pads the body or the page overscrolls. */
 html,
 body {
   background-color: #ffb50d;
 }
 
 body {
-  font-family: "Nunito Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-}
-
-html.nunito-ready body {
-  font-family: Nunito, "Nunito Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-}
-
-.App {
-  overflow-x: clip;
-}
-
-/* A collapsed auto-ad wrapper should not leave a white plate on the hero.
-   Do not set height, display, or visibility — that can hide a filled ad. */
-.google-auto-placed {
-  background-color: transparent;
+  font-family: "Nunito", "Nunito Fallback", sans-serif;
 }
 
 
