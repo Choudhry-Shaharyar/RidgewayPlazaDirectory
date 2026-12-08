@@ -74,6 +74,16 @@
   line-height: 1.4;
 }
 
+.restaurant-card .phone-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.restaurant-card .phone-link:hover,
+.restaurant-card .phone-link:focus-visible {
+  text-decoration: underline;
+}
+
 .restaurant-card:hover {
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
   transform: translateY(-6px);

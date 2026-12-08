@@ -1,20 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-
 html {
-  background-color: #000000;
-  overflow-x: hidden;
+  /* iOS paints the document canvas — status bar, rubber-band, and the
+     strip an AdSense anchor ad opens — with this color, not the hero
+     image. It must match the hero orange or that strip flashes white. */
+  background-color: #ffb50d;
+  overflow-x: clip;
+  overscroll-behavior-y: none;
 }
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: "Nunito Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #fafafa;
-  color: #000000;
-  overscroll-behavior: none;
+  background-color: #ffb50d;
+  color: #1a1a1a;
+  overscroll-behavior-y: none;
 }
 
 code {

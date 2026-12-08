@@ -7,6 +7,7 @@ function RestaurantGrid() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCuisine, setSelectedCuisine] = useState('');
   const [isLoading, setIsLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
   const itemsPerPage = 18;
   const [currentPage, setCurrentPage] = useState(1);
   const restaurantGridRef = useRef(null);
@@ -21,7 +22,6 @@ function RestaurantGrid() {
   const handleSearchTermChange = (event) => {
     setSearchTerm(event.target.value);
     setCurrentPage(1);
-    scrollToTop();
   };
 
   const clearFilters = () => {
@@ -33,13 +33,19 @@ function RestaurantGrid() {
   useEffect(() => {
     setIsLoading(true);
     fetch('data/restaurants.json')
-      .then(response => response.json())
+      .then(response => {
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        return response.json();
+      })
       .then(data => {
         setRestaurants(data);
         setIsLoading(false);
       })
       .catch(error => {
         console.error('Error fetching restaurants:', error);
+        setLoadError(true);
         setIsLoading(false);
       });
   }, []);
@@ -73,9 +79,11 @@ function RestaurantGrid() {
     }
   };
 
-  if (currentPage > totalPages && totalPages !== 0) {
-    setCurrentPage(1);
-  }
+  useEffect(() => {
+    if (totalPages !== 0 && currentPage > totalPages) {
+      setCurrentPage(1);
+    }
+  }, [currentPage, totalPages]);
 
   return (
     <div className="content-container">
@@ -113,6 +121,11 @@ function RestaurantGrid() {
           <div className="loading-container">
             <div className="loading-spinner"></div>
             <p>Loading restaurants...</p>
+          </div>
+        ) : loadError ? (
+          <div className="empty-state">
+            <h3>Could not load restaurants</h3>
+            <p>Check your connection and refresh the page.</p>
           </div>
         ) : filteredRestaurants.length === 0 ? (
           <div className="empty-state">

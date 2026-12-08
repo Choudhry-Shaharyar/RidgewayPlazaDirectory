@@ -4,6 +4,13 @@ import './Map.css';
 const InteractiveMap = () => {
   useEffect(() => {
     const iframe = document.querySelector('.mapIframe');
+    if (!iframe) {
+      return undefined;
+    }
+    if (typeof IntersectionObserver === 'undefined') {
+      iframe.src = iframe.dataset.src;
+      return undefined;
+    }
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
