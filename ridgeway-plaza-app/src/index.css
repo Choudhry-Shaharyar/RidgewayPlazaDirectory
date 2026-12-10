@@ -1,7 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 html {
-  background-color: #000000;
+  /* Canvas color only. iOS paints this behind the status bar and in the
+     gap an anchor ad opens. Hero and section backgrounds are unchanged. */
+  background-color: #ffb50d;
   overflow-x: hidden;
 }
 

@@ -13,8 +13,16 @@
   }
 }
 
+/* Bootstrap reboot sets body to white and loads after index.css.
+   The hero image still paints the page; this only colors the canvas
+   Safari shows when an anchor ad pads the body or the page overscrolls. */
+html,
 body {
-  font-family: "Nunito", sans-serif;
+  background-color: #ffb50d;
+}
+
+body {
+  font-family: "Nunito", "Nunito Fallback", sans-serif;
 }
 
 
