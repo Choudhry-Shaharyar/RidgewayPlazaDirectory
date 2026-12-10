@@ -93,17 +93,38 @@
   margin-top: 16px;
 }
 
+.footer-mobile-line {
+  display: none;
+}
+
 @media (max-width: 550px) {
   .footer {
-    padding: 36px 20px;
+    padding: 16px 12px;
   }
 
-  .footer .email {
-    font-size: 14px;
+  .footer-content {
+    gap: 0;
+    max-width: none;
   }
 
-  .cta-button {
-    padding: 10px 24px;
-    font-size: 13px;
+  .call-to-action,
+  .footer-bottom {
+    display: none;
+  }
+
+  .footer-mobile-line {
+    display: block;
+    width: 100%;
+    color: #555555;
+    font-size: clamp(11px, 3.2vw, 14px);
+    font-weight: 500;
+    line-height: 1;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .footer-mobile-line:hover {
+    color: #1a1a1a;
   }
 }
