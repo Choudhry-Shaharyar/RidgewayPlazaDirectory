@@ -2,6 +2,63 @@ import React, { useState, useEffect, useRef } from 'react';
 import RestaurantCard from './RestaurantCard';
 import './RestaurantCard.css';
 
+const LIST_SCROLL_MS = 560;
+
+function easeInOutCubic(t) {
+  return t < 0.5 ? 4 * t * t * t : 1 - ((-2 * t + 2) ** 3) / 2;
+}
+
+function shouldUseSlowListScroll() {
+  return window.matchMedia('(max-width: 900px), (pointer: coarse)').matches;
+}
+
+// iOS treats scroll-behavior:smooth as a very short animation and will
+// paint the orange canvas if the list collapses mid-flight. Drive the
+// scroll ourselves and keep scroll-behavior off for the duration.
+function scrollListIntoView(element, tokenRef) {
+  const target = Math.max(0, window.scrollY + element.getBoundingClientRect().top);
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  const previous = root.style.scrollBehavior;
+
+  if (reduced) {
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, target);
+    root.style.scrollBehavior = previous;
+    return Promise.resolve();
+  }
+
+  if (!shouldUseSlowListScroll()) {
+    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return Promise.resolve();
+  }
+
+  const token = (tokenRef.current += 1);
+  root.style.scrollBehavior = 'auto';
+  const start = window.scrollY;
+  const distance = target - start;
+  const started = performance.now();
+
+  return new Promise((resolve) => {
+    const frame = (now) => {
+      if (tokenRef.current !== token) {
+        root.style.scrollBehavior = previous;
+        resolve();
+        return;
+      }
+      const progress = Math.min(1, (now - started) / LIST_SCROLL_MS);
+      window.scrollTo(0, start + distance * easeInOutCubic(progress));
+      if (progress < 1) {
+        requestAnimationFrame(frame);
+      } else {
+        root.style.scrollBehavior = previous;
+        resolve();
+      }
+    };
+    requestAnimationFrame(frame);
+  });
+}
+
 function RestaurantGrid() {
   const [restaurants, setRestaurants] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
@@ -10,6 +67,8 @@ function RestaurantGrid() {
   const itemsPerPage = 18;
   const [currentPage, setCurrentPage] = useState(1);
   const restaurantGridRef = useRef(null);
+  const listRef = useRef(null);
+  const scrollToken = useRef(0);
 
   const handleCuisineChange = (event) => {
     setSelectedCuisine(event.target.value);
@@ -58,18 +117,51 @@ function RestaurantGrid() {
   const visibleRestaurants = filteredRestaurants.slice(startIndex, endIndex);
 
   const goToPage = (page) => {
+    const list = listRef.current;
+    if (list) {
+      // Hold the outgoing list height so the page cannot shrink to the
+      // orange canvas while the next cards and images take their place.
+      list.style.minHeight = `${list.offsetHeight}px`;
+    }
     setCurrentPage(page);
   };
 
   useEffect(() => {
+    const list = listRef.current;
+    let cancelled = false;
+    const release = () => {
+      if (!cancelled && list) list.style.minHeight = '';
+    };
+
+    let scrollDone = Promise.resolve();
     if (currentPage > 1 && restaurantGridRef.current) {
-      restaurantGridRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      scrollDone = scrollListIntoView(restaurantGridRef.current, scrollToken);
     }
+
+    const images = list ? Array.from(list.querySelectorAll('img')) : [];
+    const imagesDone = Promise.all(images.map((img) => (
+      img.complete
+        ? Promise.resolve()
+        : new Promise((resolve) => {
+          img.addEventListener('load', resolve, { once: true });
+          img.addEventListener('error', resolve, { once: true });
+        })
+    )));
+    const fallback = setTimeout(release, LIST_SCROLL_MS + 400);
+    Promise.all([scrollDone, imagesDone]).then(() => {
+      clearTimeout(fallback);
+      release();
+    });
+
+    return () => {
+      cancelled = true;
+      clearTimeout(fallback);
+    };
   }, [currentPage]);
 
   const scrollToTop = () => {
     if (restaurantGridRef.current) {
-      restaurantGridRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      scrollListIntoView(restaurantGridRef.current, scrollToken);
     }
   };
 
@@ -124,7 +216,7 @@ function RestaurantGrid() {
             </button>
           </div>
         ) : (
-          <div className="restaurant-grid">
+          <div className="restaurant-grid" ref={listRef}>
             {visibleRestaurants.map(restaurant => (
               <RestaurantCard key={restaurant.id} {...restaurant} />
             ))}
