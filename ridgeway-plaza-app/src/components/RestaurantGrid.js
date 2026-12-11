@@ -69,6 +69,7 @@ function RestaurantGrid() {
   const restaurantGridRef = useRef(null);
   const listRef = useRef(null);
   const scrollToken = useRef(0);
+  const previousPage = useRef(currentPage);
 
   const handleCuisineChange = (event) => {
     setSelectedCuisine(event.target.value);
@@ -134,7 +135,13 @@ function RestaurantGrid() {
     };
 
     let scrollDone = Promise.resolve();
-    if (currentPage > 1 && restaurantGridRef.current) {
+    // Scroll on every page change, including back to page 1. The previous
+    // `currentPage > 1` check skipped the 2 -> 1 transition, leaving mobile
+    // users at the bottom of the list. Comparing against the previous page
+    // still avoids scrolling on the initial mount.
+    const pageChanged = previousPage.current !== currentPage;
+    previousPage.current = currentPage;
+    if (pageChanged && restaurantGridRef.current) {
       scrollDone = scrollListIntoView(restaurantGridRef.current, scrollToken);
     }
 
