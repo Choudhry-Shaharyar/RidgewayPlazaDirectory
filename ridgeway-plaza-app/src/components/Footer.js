@@ -24,6 +24,14 @@ const Footer = () => {
             <span className="footer-divider">·</span>
             <a href="/privacy-policy.html" className="privacy-link">Privacy Policy</a>
           </div>
+          <a
+            className="footer-mobile-line"
+            href="https://ridgewayplazaeats.substack.com/subscribe?next=https%3A%2F%2Fsubstack.com%2F%40ridgewayplazaeats&utm_source=profile-page&utm_medium=web&utm_campaign=substack_profile&just_signed_up=true"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Subscribe to our newsletter for the latest updates
+          </a>
         </div>
       </div>
     </footer>
