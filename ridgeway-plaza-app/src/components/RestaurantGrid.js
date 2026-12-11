@@ -165,6 +165,39 @@ function RestaurantGrid() {
     }
   };
 
+  // Warm the browser cache with the next page's card images during idle
+  // time so pagination does not start downloading from cold on click.
+  useEffect(() => {
+    if (isLoading || currentPage >= totalPages) return undefined;
+
+    const nextImages = filteredRestaurants
+      .slice(currentPage * itemsPerPage, (currentPage + 1) * itemsPerPage)
+      .map((restaurant) => restaurant.image)
+      .filter(Boolean);
+    if (nextImages.length === 0) return undefined;
+
+    const prefetch = () => {
+      nextImages.forEach((image) => {
+        const img = new Image();
+        const smallImage = image.replace(/\.webp$/i, '-400.webp');
+        if (smallImage !== image) {
+          img.srcset = `${smallImage} 400w, ${image} 800w`;
+          img.sizes = '(max-width: 550px) 100vw, (max-width: 900px) 50vw, 400px';
+        }
+        img.src = image;
+      });
+    };
+
+    if ('requestIdleCallback' in window) {
+      const idleId = window.requestIdleCallback(prefetch, { timeout: 3000 });
+      return () => window.cancelIdleCallback(idleId);
+    }
+    const timeoutId = setTimeout(prefetch, 1500);
+    return () => clearTimeout(timeoutId);
+    // filteredRestaurants is derived from the deps below.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isLoading, currentPage, totalPages, restaurants, searchTerm, selectedCuisine]);
+
   if (currentPage > totalPages && totalPages !== 0) {
     setCurrentPage(1);
   }

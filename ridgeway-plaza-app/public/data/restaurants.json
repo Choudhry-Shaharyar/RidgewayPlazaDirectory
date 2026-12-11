@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Namkeen",
     "address": "3920 Eglinton Ave W #32",
-    "image": "images/namkeen.jpg",
+    "image": "images/namkeen.webp",
     "phone": "(905) 820-9292",
     "website": "https://www.eatnamkeen.com/",
     "category": "American"
@@ -12,7 +12,7 @@
     "id": 2,
     "name": "Mermaid Boil",
     "address": "4700 Ridgeway Dr #73",
-    "image": "images/mermaidBoil.jpg",
+    "image": "images/mermaidBoil.webp",
     "phone": "(905) 569-8388",
     "website": "https://mermaidboil.com/",
     "category": "Middle Eastern"
@@ -21,7 +21,7 @@
     "id": 3,
     "name": "District Tacos",
     "address": "3460 Platinum Dr #24",
-    "image": "images/DistrictTaco.jpg",
+    "image": "images/DistrictTaco.webp",
     "phone": "(905) 608-0848",
     "website": "https://www.districttacos.ca/",
     "category": "Mexican"
@@ -30,7 +30,7 @@
     "id": 4,
     "name": "Jabal Coffee House",
     "address": "3515 Odyssey Dr #63",
-    "image": "images/Jabal.jpg",
+    "image": "images/Jabal.webp",
     "website": "https://jabalcoffeehouse.com/",
     "phone": "(905) 828-9800",
     "category": "Cafe"
@@ -39,7 +39,7 @@
     "id": 5,
     "name": "Hakkalicious",
     "address": "3460 Platinum Dr #19",
-    "image": "images/hakkalicious.jpg",
+    "image": "images/hakkalicious.webp",
     "phone": "(905) 569-7500",
     "website": "http://hakkalicious.ca/",
     "category": "Chinese"
@@ -48,7 +48,7 @@
     "id": 6,
     "name": "Ginsoy",
     "address": "3505 Odyssey Dr #75",
-    "image": "images/ginsoy2.jpg",
+    "image": "images/ginsoy2.webp",
     "phone": "+1-866-616-3151",
     "website": "https://ginsoy.ca/menu/",
     "category": "Chinese"
@@ -57,7 +57,7 @@
     "id": 7,
     "name": "Dolmaz",
     "address": "3870 Eglinton Ave W #52",
-    "image": "images/dolmaz.jpg",
+    "image": "images/dolmaz.webp",
     "phone": "(905) 569-0999",
     "website": "https://dolmaz.ca/",
     "category": "Middle Eastern"
@@ -66,7 +66,7 @@
     "id": 8,
     "name": "Burger Factory",
     "address": "4500 Ridgeway Dr, L5M 7N4",
-    "image": "images/burgerFactory.jpg",
+    "image": "images/burgerFactory.webp",
     "phone": "(905) 607-6444",
     "website": "http://burgerfactory.ca/",
     "category": "American"
@@ -75,7 +75,7 @@
     "id": 9,
     "name": "Melt n Dip",
     "address": "3910 Eglinton Ave W #41-42",
-    "image": "images/dip.jpg",
+    "image": "images/dip.webp",
     "phone": "(905) 608-8300",
     "website": "https://meltndip.com/",
     "category": "Dessert"
@@ -84,7 +84,7 @@
     "id": 10,
     "name": "Zalabya",
     "address": "3700 Eglinton Ave W #56",
-    "image": "images/zalabya.jpg",
+    "image": "images/zalabya.webp",
     "phone": "(905) 820-7700",
     "website": "https://zalabya.ca/",
     "category": "Dessert"
@@ -93,7 +93,7 @@
     "id": 11,
     "name": "Nawab's Legendary BBQ",
     "address": "3525 Platinum Dr #117",
-    "image": "images/nawab.jpg",
+    "image": "images/nawab.webp",
     "phone": "(905) 607-0090",
     "website": "https://www.nawabsbbq.ca/",
     "category": "South Asian"
@@ -102,7 +102,7 @@
     "id": 12,
     "name": "Monasaba",
     "address": "3465 Platinum Dr #100",
-    "image": "images/monasaba.jpg",
+    "image": "images/monasaba.webp",
     "phone": "(647) 370-4752",
     "website": "https://www.monasabafoods.com/catering/ridgeway-plaza",
     "category": "Middle Eastern"
@@ -120,7 +120,7 @@
     "id": 14,
     "name": "Kanafani Sweets & Coffee",
     "address": "3505 Odyssey Dr #66",
-    "image": "images/kanafani.jpg",
+    "image": "images/kanafani.webp",
     "phone": "(905) 828-0300",
     "website": "http://kanafani.ca/",
     "category": "Dessert"
@@ -129,7 +129,7 @@
     "id": 15,
     "name": "Firefly Burger",
     "address": "3525 Platinum Dr #111",
-    "image": "images/firefly.jpg",
+    "image": "images/firefly.webp",
     "phone": "(905) 828-0020",
     "website": "https://fireflyburgers.ca/",
     "category": "American"
@@ -138,7 +138,7 @@
     "id": 16,
     "name": "Smash Burger/Steak",
     "address": "3970 Eglinton Ave W #4",
-    "image": "images/smashburgersteak.jpg",
+    "image": "images/smashburgersteak.webp",
     "phone": "(905) 607-9009",
     "website": "https://www.instagram.com/smashburgersteak/",
     "category": "American"
@@ -147,7 +147,7 @@
     "id": 17,
     "name": "Cherry's Desserts",
     "address": "3525 Platinum Dr #121",
-    "image": "images/cherry.jpg",
+    "image": "images/cherry.webp",
     "phone": "(905) 569-6001",
     "website": "https://cherrysdesserts.ca/",
     "category": "Dessert"
@@ -156,7 +156,7 @@
     "id": 18,
     "name": "Farooj Abo Alabed",
     "address": "4700 Ridgeway Dr #74",
-    "image": "images/faroojAboAlabed.jpg",
+    "image": "images/faroojAboAlabed.webp",
     "website": "https://www.faroojaboalabed.ca/",
     "category": "Middle Eastern"
   },
@@ -164,7 +164,7 @@
     "id": 19,
     "name": "Aseer Time",
     "address": "3470 Platinum Dr #37",
-    "image": "images/aseer.jpg",
+    "image": "images/aseer.webp",
     "phone": "(905) 607-0007",
     "website": "https://aseertime.taplink.ws/",
     "category": "Dessert"
@@ -173,7 +173,7 @@
     "id": 20,
     "name": "Church's Texas Chicken",
     "address": "4700 Ridgeway Dr #66",
-    "image": "images/churchs.jpg",
+    "image": "images/churchs.webp",
     "phone": "(905) 828-8100",
     "website": "https://ontario.churchstexaschicken.com/",
     "category": "American"
@@ -182,7 +182,7 @@
     "id": 21,
     "name": "3 Food Street",
     "address": "4700 Ridgeway Dr #71",
-    "image": "images/3food.jpg",
+    "image": "images/3food.webp",
     "phone": "(905) 607-1333",
     "website": "http://3foodstreet.com/",
     "category": "South Asian"
@@ -191,7 +191,7 @@
     "id": 22,
     "name": "Mermaid Fish & Grill House",
     "address": "4700 Ridgeway Dr #72",
-    "image": "images/mermaidfish.jpg",
+    "image": "images/mermaidfish.webp",
     "phone": "(905) 569-8200",
     "website": "http://mermaidfishhouse.com/",
     "category": "Middle Eastern"
@@ -204,13 +204,12 @@
     "phone": "(905) 569-1888",
     "website": "https://sumaqrestaurant.ca/",
     "category": "Middle Eastern"
-
   },
   {
     "id": 24,
     "name": "Crown Pastries",
     "address": "3480 Platinum Dr #96",
-    "image": "images/crownPastries.jpg",
+    "image": "images/crownPastries.webp",
     "phone": "(905) 602-2018",
     "website": "https://crownpastries.com/",
     "category": "Dessert"
@@ -219,7 +218,7 @@
     "id": 25,
     "name": "Sandy's Egyptian Taste",
     "address": "3700 Eglinton Ave W #57",
-    "image": "images/sandy.png",
+    "image": "images/sandy.webp",
     "phone": "(647) 285-4888",
     "website": "http://www.sandysegyptiantaste.ca/",
     "category": "Middle Eastern"
@@ -228,7 +227,7 @@
     "id": 26,
     "name": "Karahi Boys",
     "address": "3525 Platinum Dr #113",
-    "image": "images/KarahiBoys.jpg",
+    "image": "images/KarahiBoys.webp",
     "phone": "(905) 273-3600",
     "website": "https://www.karahiboys.com/",
     "category": "South Asian"
@@ -237,7 +236,7 @@
     "id": 27,
     "name": "Brar's",
     "address": "3910 Eglinton Ave W #37, 38",
-    "image": "images/brar.jpg",
+    "image": "images/brar.webp",
     "phone": "(226) 781-2727",
     "website": "http://brars.ca/",
     "category": "South Asian"
@@ -246,7 +245,7 @@
     "id": 28,
     "name": "Lahori Flame",
     "address": "3910 Eglinton Ave W #40",
-    "image": "images/LahoriFlame.jpg",
+    "image": "images/LahoriFlame.webp",
     "phone": "(905) 607-0202",
     "website": "https://lahoriflame.co/",
     "category": "South Asian"
@@ -255,7 +254,7 @@
     "id": 29,
     "name": "Wavey Ceviches",
     "address": "3700 Eglinton Ave W #64",
-    "image": "images/ceviche.jpg",
+    "image": "images/ceviche.webp",
     "phone": "(905) 820-0700",
     "website": "https://www.waveyceviches.ca/",
     "category": "Peruvian"
@@ -264,7 +263,7 @@
     "id": 30,
     "name": "Asli Shawarma",
     "address": "3970 Eglinton Ave W #6",
-    "image": "images/Asli.jpg",
+    "image": "images/Asli.webp",
     "phone": "(905) 820-4100",
     "website": "https://www.instagram.com/aslishawarma/",
     "category": "Middle Eastern"
@@ -282,7 +281,7 @@
     "id": 32,
     "name": "Spice Villa",
     "address": "3960 Eglinton Ave W #18",
-    "image": "images/spillaVilla.jpg",
+    "image": "images/spillaVilla.webp",
     "phone": "(905) 607-6333",
     "website": "https://www.spicevillamissisauga.com/",
     "category": "South Asian"
@@ -291,7 +290,7 @@
     "id": 33,
     "name": "Chef G",
     "address": "3960 Eglinton Ave W #19",
-    "image": "images/ChefG.jpg",
+    "image": "images/ChefG.webp",
     "phone": "(905) 828-4440",
     "website": "http://chefg.ca/",
     "category": "South Asian"
@@ -300,7 +299,7 @@
     "id": 34,
     "name": "Mountain Burger",
     "address": "3960 Eglinton Ave W #20",
-    "image": "images/mountainBurger.jpg",
+    "image": "images/mountainBurger.webp",
     "phone": "(905) 820-6377",
     "website": "https://mountainburger.ca/",
     "category": "American"
@@ -309,7 +308,7 @@
     "id": 35,
     "name": "GC Burger",
     "address": "3920 Eglinton Ave W #28",
-    "image": "images/GC.jpg",
+    "image": "images/GC.webp",
     "phone": "(905) 569-1400",
     "website": "https://thegcburger.com/menu/",
     "category": "American"
@@ -318,7 +317,7 @@
     "id": 36,
     "name": "Chai Pani",
     "address": "3920 Eglinton Ave W #34",
-    "image": "images/chaipani.jpg",
+    "image": "images/chaipani.webp",
     "phone": "(905) 828-0662",
     "website": "https://www.chaipanistreetary.com/",
     "category": "South Asian"
@@ -327,7 +326,7 @@
     "id": 37,
     "name": "Bakhtar Kabab",
     "address": "3910 Eglinton Ave W #39",
-    "image": "images/Bakhtar.jpg",
+    "image": "images/Bakhtar.webp",
     "phone": "(905) 820-0222",
     "website": "https://www.bakhtarkabab.ca/menu/",
     "category": "Afghan"
@@ -336,7 +335,7 @@
     "id": 38,
     "name": "MyKolachi",
     "address": "3900 Eglinton Ave W #126",
-    "image": "images/MyKolachi.jpg",
+    "image": "images/MyKolachi.webp",
     "phone": "(905) 569-3900",
     "website": "https://www.mykolachi.ca/",
     "category": "South Asian"
@@ -345,7 +344,7 @@
     "id": 39,
     "name": "City South Pizza",
     "address": "3900 Eglinton Ave W #46",
-    "image": "images/CitySouth.jpg",
+    "image": "images/CitySouth.webp",
     "phone": "(905) 607-0607",
     "website": "https://citysouthpizza.ca/",
     "category": "American"
@@ -354,7 +353,7 @@
     "id": 40,
     "name": "Shawarma Avenue",
     "address": "3900 Eglinton Ave W #45",
-    "image": "images/ShawarmaAvenue.jpeg",
+    "image": "images/ShawarmaAvenue.webp",
     "phone": "(905) 828-0400",
     "website": "http://shawarmaavenue.ca/",
     "category": "Middle Eastern"
@@ -363,7 +362,7 @@
     "id": 41,
     "name": "Boardwalk Burgers",
     "address": "3525 Platinum Dr #124",
-    "image": "images/Boardwalk.jpg",
+    "image": "images/Boardwalk.webp",
     "phone": "(905) 608-0007",
     "website": "https://www.boardwalkburgers.ca/",
     "category": "American"
@@ -372,7 +371,7 @@
     "id": 42,
     "name": "Baskin Robbins",
     "address": "3900 Eglinton Ave W #43",
-    "image": "images/Baskin.jpg",
+    "image": "images/Baskin.webp",
     "phone": "(905) 608-1600",
     "website": "https://www.baskinrobbins.ca/",
     "category": "Dessert"
@@ -381,7 +380,7 @@
     "id": 43,
     "name": "Chatori Gali",
     "address": "3525 Odyssey Dr #47",
-    "image": "images/chatoriGali.jpg",
+    "image": "images/chatoriGali.webp",
     "phone": "(647) 600-4122",
     "website": "https://www.chatorigali.ca/",
     "category": "South Asian"
@@ -390,7 +389,7 @@
     "id": 44,
     "name": "Potato Bar",
     "address": "3525 Platinum Dr #119",
-    "image": "images/potatoBar.jpg",
+    "image": "images/potatoBar.webp",
     "phone": "(905) 569-0400",
     "website": "https://www.potatobar.ca/",
     "category": "American"
@@ -399,7 +398,7 @@
     "id": 45,
     "name": "Jungle Bistro",
     "address": "3970 Eglinton Ave W #7",
-    "image": "images/JungleBistro.jpg",
+    "image": "images/JungleBistro.webp",
     "phone": "(905) 820-0760",
     "website": "https://junglebistro.ca/",
     "category": "South Asian"
@@ -408,7 +407,7 @@
     "id": 46,
     "name": "Chulla Express",
     "address": "3525 Platinum Dr #122",
-    "image": "images/Chulla.jpg",
+    "image": "images/Chulla.webp",
     "phone": "(905) 828-0699",
     "website": "http://chullaexpress.com/",
     "category": "South Asian"
@@ -417,7 +416,7 @@
     "id": 47,
     "name": "Nihari Inn",
     "address": "3525 Platinum Dr #104",
-    "image": "images/nihari_inn.jpg",
+    "image": "images/nihari_inn.webp",
     "phone": "(905) 902-4141",
     "website": "http://nihariinn.com/",
     "category": "South Asian"
@@ -426,7 +425,7 @@
     "id": 48,
     "name": "Matari Coffee Co.",
     "address": "3465 Platinum Dr #97",
-    "image": "images/Matari.jpg",
+    "image": "images/Matari.webp",
     "phone": "(905) 569-8111",
     "website": "https://mataricoffee.com/",
     "category": "Cafe"
@@ -435,7 +434,7 @@
     "id": 49,
     "name": "Gong Cha",
     "address": "3465 Platinum Dr #101",
-    "image": "images/GongCha.jpg",
+    "image": "images/GongCha.webp",
     "phone": "(905) 607-0330",
     "website": "https://gong-cha.ca/",
     "category": "Cafe"
@@ -444,7 +443,7 @@
     "id": 50,
     "name": "Garage Steakhouse & Grill",
     "address": "3535 Odyssey Dr #83",
-    "image": "images/garageSteakhouse.jpg",
+    "image": "images/garageSteakhouse.webp",
     "phone": "(866) 787-0707",
     "website": "https://garagesteakhouse.com/",
     "category": "American"
@@ -453,7 +452,7 @@
     "id": 51,
     "name": "Fusion Flo",
     "address": "3525 Platinum Dr #106",
-    "image": "images/FusionFlo.jpg",
+    "image": "images/FusionFlo.webp",
     "phone": "905) 607-1615",
     "website": "https://fusionflo.ca/",
     "category": "Lounge"
@@ -462,7 +461,7 @@
     "id": 52,
     "name": "Karachi Food Court",
     "address": "3450 Platinum Dr",
-    "image": "images/KarachiFoodCourt.jpg",
+    "image": "images/KarachiFoodCourt.webp",
     "phone": "(905) 606-2277",
     "website": "https://www.instagram.com/kkababwala/",
     "category": "South Asian"
@@ -471,7 +470,7 @@
     "id": 53,
     "name": "Rahat Bakery",
     "address": "3920 Eglinton Ave W #24",
-    "image": "images/rahat.jpg",
+    "image": "images/rahat.webp",
     "phone": "(905) 820-1500",
     "website": "https://rahatbaker.ca/",
     "category": "Cafe"
@@ -480,7 +479,7 @@
     "id": 54,
     "name": "Shawarma Alzaeem",
     "address": "3960 Eglinton Ave W #21",
-    "image": "images/ShawarmaAlzaeem.jpg",
+    "image": "images/ShawarmaAlzaeem.webp",
     "phone": "(437) 606-7724",
     "website": "https://alzaeem.ca/",
     "category": "Middle Eastern"
@@ -489,7 +488,7 @@
     "id": 55,
     "name": "IceCoal Lounge",
     "address": "3545 Odyssey Dr #3",
-    "image": "images/iceCoal.jpg",
+    "image": "images/iceCoal.webp",
     "phone": "(437) 422-0423",
     "website": "https://icecoal.ca/",
     "category": "Lounge"
@@ -498,7 +497,7 @@
     "id": 56,
     "name": "Alforat",
     "address": "3460 Platinum Dr #20",
-    "image": "images/Alforat.jpg",
+    "image": "images/Alforat.webp",
     "phone": "(905) 606-2600",
     "website": "https://www.alforat.ca/",
     "category": "Middle Eastern"
@@ -507,7 +506,7 @@
     "id": 57,
     "name": "Pizza Hut",
     "address": "3470 Platinum Dr #41",
-    "image": "images/PizzaHut.jpg",
+    "image": "images/PizzaHut.webp",
     "phone": "(905) 569-0005",
     "website": "https://www.pizzahut.ca/huts/ca-1/R59901?utm_source=google&utm_medium=listings&utm_campaign=YEXT&y_source=1_NjUxMDE0MTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
     "category": "American"
@@ -516,7 +515,7 @@
     "id": 58,
     "name": "Subway",
     "address": "3470 Platinum Dr #40",
-    "image": "images/Subway.jpg",
+    "image": "images/Subway.webp",
     "phone": "(905) 607-0032",
     "website": "http://www.subway.com/",
     "category": "American"
@@ -525,7 +524,7 @@
     "id": 59,
     "name": "Znoud Al-Hamdani",
     "address": "3525 Odyssey Dr #50",
-    "image": "images/Znoud.jpg",
+    "image": "images/Znoud.webp",
     "phone": "(905) 607-3300",
     "website": "https://znoudal-hamdani.com/",
     "category": "Dessert"
@@ -534,7 +533,7 @@
     "id": 60,
     "name": "Fire Spot",
     "address": "3515 Odyssey Dr #61",
-    "image": "images/FireSpot.jpg",
+    "image": "images/FireSpot.webp",
     "phone": "(905) 607-6800",
     "website": "https://firespotdessert.ca/",
     "category": "Dessert"
@@ -543,7 +542,7 @@
     "id": 61,
     "name": "Lahore Chaat & Desi Burger",
     "address": "3515 Odyssey Dr #58",
-    "image": "images/DesiBurger.jpg",
+    "image": "images/DesiBurger.webp",
     "phone": "(905) 569-9005",
     "website": "https://www.lahorechaatdesiburger.com/",
     "category": "South Asian"
@@ -561,7 +560,7 @@
     "id": 63,
     "name": "The Dough Diaries",
     "address": "3535 Odyssey Dr #90",
-    "image": "images/DoughStory3.jpg",
+    "image": "images/DoughStory3.webp",
     "phone": "(437) 980-2700",
     "website": "https://thedoughdiaries.ca/",
     "category": "Cafe"
@@ -570,7 +569,7 @@
     "id": 64,
     "name": "Cha Sha",
     "address": "3535 Odyssey Dr",
-    "image": "images/ChaSha.jpg",
+    "image": "images/ChaSha.webp",
     "phone": "(905) 569-6007",
     "website": "https://www.chashaa.com/",
     "category": "South Asian"
@@ -579,7 +578,7 @@
     "id": 65,
     "name": "Sun Chinese Cuisine",
     "address": "3480 Platinum Dr #110",
-    "image": "images/SunChinese2.jpg",
+    "image": "images/SunChinese2.webp",
     "phone": "(905) 828-9090",
     "website": "http://www.sunchinesecuisine.com/",
     "category": "Chinese"
@@ -588,7 +587,7 @@
     "id": 66,
     "name": "Mutabak Karak",
     "address": "3480 Platinum Dr #98",
-    "image": "images/Mutabak.jpg",
+    "image": "images/Mutabak.webp",
     "phone": "(905) 606-2226",
     "website": "https://www.mutabakkarak.com/",
     "category": "Middle Eastern"
@@ -597,7 +596,7 @@
     "id": 67,
     "name": "Celio Lounge",
     "address": "3505 Odyssey Dr #74",
-    "image": "images/celio.jpg",
+    "image": "images/celio.webp",
     "phone": "(416) 666-6744",
     "website": "https://www.celiolounge.ca/",
     "category": "Lounge"
@@ -606,7 +605,7 @@
     "id": 68,
     "name": "Karahi Master",
     "address": "3525 Platinum Dr #105",
-    "image": "images/karahimaster.jpeg",
+    "image": "images/karahimaster.webp",
     "website": "https://karahimaster.ca/",
     "phone": "(905) 607-2555",
     "category": "South Asian"
@@ -615,7 +614,7 @@
     "id": 69,
     "name": "Istanbul Doner House",
     "address": "3450 Platinum Dr #6",
-    "image": "images/IstanbulDonerHouse.jpg",
+    "image": "images/IstanbulDonerHouse.webp",
     "phone": "(905) 607-0777",
     "website": "https://istanbuldonerhouseridgeway.com/",
     "category": "Middle Eastern"
@@ -624,7 +623,7 @@
     "id": 70,
     "name": "Indulge Lounge & Cafe",
     "address": "3535 Odyssey Dr #87",
-    "image": "images/indulge.jpg",
+    "image": "images/indulge.webp",
     "website": "https://www.indulgelounge.ca/",
     "phone": "(905) 569-6005",
     "category": "Cafe"
@@ -633,7 +632,7 @@
     "id": 71,
     "name": "Bob's Shinwari",
     "address": "3505 Odyssey Dr #69",
-    "image": "images/bobsShinwari.jpg",
+    "image": "images/bobsShinwari.webp",
     "phone": "(905) 607-1786",
     "website": "https://bobsshinwari.com/",
     "category": "South Asian"
@@ -642,7 +641,7 @@
     "id": 72,
     "name": "Shawerma Plus",
     "address": "4700 Ridgeway Dr #67",
-    "image": "images/ShawermaPlus.jpg",
+    "image": "images/ShawermaPlus.webp",
     "website": "https://shawermaplus.com/",
     "phone": "(905) 608-8600",
     "category": "Middle Eastern"
@@ -651,7 +650,7 @@
     "id": 73,
     "name": "Helvaci Ali",
     "address": "3535 Odyssey Dr #89",
-    "image": "images/Helvaci.jpg",
+    "image": "images/Helvaci.webp",
     "website": "https://www.instagram.com/helvaciali.ontario?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
     "phone": "(905) 607-1631",
     "category": "Dessert"
@@ -660,7 +659,7 @@
     "id": 74,
     "name": "Soul 5",
     "address": "3920 Eglinton Ave W #29",
-    "image": "images/soul5.jpg",
+    "image": "images/soul5.webp",
     "website": "https://soul5.ca/",
     "phone": "(905) 608-0852",
     "category": "American"
@@ -669,7 +668,7 @@
     "id": 75,
     "name": "Zain Alsham",
     "address": "3460 Platinum Dr #21",
-    "image": "images/zain.jpg",
+    "image": "images/zain.webp",
     "website": "https://zainalsham.com/menu/",
     "phone": "(647) 472-7911",
     "category": "Middle Eastern"
@@ -678,7 +677,7 @@
     "id": 76,
     "name": "Chachee's Chai Cafe",
     "address": "3450 Platinum Dr #13",
-    "image": "images/chachee.jpg",
+    "image": "images/chachee.webp",
     "website": "https://www.instagram.com/chacheeschai/?hl=en",
     "phone": "(905) 607-0064",
     "category": "South Asian"
@@ -687,7 +686,7 @@
     "id": 77,
     "name": "Lahore Chatkhara",
     "address": "3920 Eglinton Ave #33",
-    "image": "images/chatkhara.png",
+    "image": "images/chatkhara.webp",
     "website": "https://lahorechatkhara.ca/",
     "phone": "(905) 608-8806",
     "category": "South Asian"
@@ -714,7 +713,7 @@
     "id": 80,
     "name": "Palau Kabab",
     "address": "4700 Ridgeway Dr #68",
-    "image": "images/palauKabab.jpg",
+    "image": "images/palauKabab.webp",
     "phone": "(905) 569-9833",
     "website": "https://palaukabab.ca/",
     "category": "Afghan"
@@ -732,7 +731,7 @@
     "id": 82,
     "name": "Hamdi",
     "address": "3505 Odyssey Dr #72",
-    "image": "images/hamdi.png",
+    "image": "images/hamdi.webp",
     "phone": "(905) 828-5556",
     "website": "https://hamdirestaurant.ca/",
     "category": "Somali"
@@ -741,7 +740,7 @@
     "id": 83,
     "name": "Mount Sinai",
     "address": "3700 Eglinton Ave W #61",
-    "image": "images/mountSinai.jpg",
+    "image": "images/mountSinai.webp",
     "phone": "(905) 569-2600",
     "website": "https://www.ubereats.com/ca/store/mount-sinai-true-mexican-taste/j1QP60jNRKu-6vUBuVuKxQ",
     "category": "Mexican"
@@ -750,7 +749,7 @@
     "id": 84,
     "name": "Pizza Karachi",
     "address": "3960 Eglinton Ave W #17",
-    "image": "images/pizzaKarachi.jpg",
+    "image": "images/pizzaKarachi.webp",
     "phone": "(905) 569-0077",
     "website": "http://www.pizzakarachi.ca/",
     "category": "South Asian"
@@ -759,7 +758,7 @@
     "id": 85,
     "name": "Yaaron Ka Adda",
     "address": "3920 Eglinton Ave W",
-    "image": "images/yaaron.jpg",
+    "image": "images/yaaron.webp",
     "phone": "(905) 569-9222",
     "website": "http://yaaronkaadda.ca/",
     "category": "South Asian"
@@ -768,7 +767,7 @@
     "id": 86,
     "name": "Honey Teapresso",
     "address": "3700 Eglinton Ave W #60",
-    "image": "images/honeyTeaEspresso.jpg",
+    "image": "images/honeyTeaEspresso.webp",
     "phone": "(905) 606-2200",
     "website": "http://www.honeyteapresso.com/",
     "category": "Cafe"
@@ -777,7 +776,7 @@
     "id": 87,
     "name": "Dera Biryani",
     "address": "3505 Odyssey Dr #70",
-    "image": "images/dera.jpg",
+    "image": "images/dera.webp",
     "phone": "(647) 803-5497",
     "website": "https://www.facebook.com/DeraBiryani/",
     "category": "South Asian"
@@ -786,7 +785,7 @@
     "id": 88,
     "name": "Bollywood Unlimited",
     "address": "3970 Eglinton Ave W A-5",
-    "image": "images/BollywoodUnlimited.jpg",
+    "image": "images/BollywoodUnlimited.webp",
     "phone": "(905) 820-0707",
     "website": "http://bollywoodunlimited.ca/",
     "category": "South Asian"
@@ -795,7 +794,7 @@
     "id": 89,
     "name": "Lazeez Shawarma",
     "address": "3465 Platinum Dr #102",
-    "image": "images/Lazeez.jpg",
+    "image": "images/Lazeez.webp",
     "phone": "(905) 820-0077",
     "website": "http://www.lazeezshawarma.com/",
     "category": "Middle Eastern"
@@ -804,7 +803,7 @@
     "id": 90,
     "name": "Nora Cakes",
     "address": "3480 Platinum Dr #97",
-    "image": "images/NoraCakes.jpg",
+    "image": "images/NoraCakes.webp",
     "phone": "(647) 549-8998",
     "website": "https://noracakes.com/",
     "category": "Dessert"
@@ -813,7 +812,7 @@
     "id": 91,
     "name": "The Bakers",
     "address": "3450 Platinum Dr #5",
-    "image": "images/TheBakers.jpg",
+    "image": "images/TheBakers.webp",
     "phone": "(905) 607-1711",
     "website": "https://thebakers.ca/",
     "category": "Middle Eastern"
@@ -822,7 +821,7 @@
     "id": 92,
     "name": "L' Afghan Grill",
     "address": "3970 Eglinton Ave W #3",
-    "image": "images/afghangrill.jpg",
+    "image": "images/afghangrill.webp",
     "phone": "(905) 569-9300",
     "website": "https://www.lafghangrill.com/",
     "category": "Afghan"
@@ -831,7 +830,7 @@
     "id": 93,
     "name": "Burger Bloc",
     "address": "3870 Eglinton Ave W #53",
-    "image": "images/burgerbloc2.jpg",
+    "image": "images/burgerbloc2.webp",
     "phone": "(905) 607-0005",
     "website": "https://burgerbloc.ca/",
     "category": "American"
@@ -840,7 +839,7 @@
     "id": 94,
     "name": "Sewar House",
     "address": "3545 Odyssey Dr #5",
-    "image": "images/sewar.jpg",
+    "image": "images/sewar.webp",
     "phone": "(905) 607-4004",
     "website": "https://www.sewarhouse.com/",
     "category": "Cafe"
@@ -849,7 +848,7 @@
     "id": 95,
     "name": "Ketkoot Iraqi Chargrilled Chicken",
     "address": "3450 Platinum Dr #11",
-    "image": "images/ketkoot.png",
+    "image": "images/ketkoot.webp",
     "phone": "(905) 828-8585",
     "website": "https://ketkoot.ca/",
     "category": "Middle Eastern"
@@ -858,7 +857,7 @@
     "id": 96,
     "name": "Dana Kabob",
     "address": "3700 Eglinton Ave W #62",
-    "image": "images/danakebob.jpg",
+    "image": "images/danakebob.webp",
     "phone": "(905) 569-7338",
     "website": "https://danakabob.ca/",
     "category": "Middle Eastern"
@@ -867,7 +866,7 @@
     "id": 97,
     "name": "Wrapstors",
     "address": "3460 Platinum Dr #25",
-    "image": "images/wrapstors.jpg",
+    "image": "images/wrapstors.webp",
     "phone": "(905) 607-9119",
     "website": "https://wrapstors.ca/",
     "category": "Middle Eastern"
@@ -876,7 +875,7 @@
     "id": 98,
     "name": "Cafe Pyaala",
     "address": "3505 Odyssey Dr #68",
-    "image": "images/cafePyaala.jpg",
+    "image": "images/cafePyaala.webp",
     "phone": "(905) 569-2666",
     "website": "https://cafepyaala.com/",
     "category": "South Asian"
@@ -899,5 +898,4 @@
     "website": "https://www.banzcake.ca/",
     "category": "Dessert"
   }
-
 ]

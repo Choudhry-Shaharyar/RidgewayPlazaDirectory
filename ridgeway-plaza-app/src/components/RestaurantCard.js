@@ -3,9 +3,26 @@ import { Card, Button, Badge } from 'react-bootstrap';
 import './RestaurantCard.css'; // Assuming your CSS file is named RestaurantCard.css
 
 function RestaurantCard({ name, address, image, phone, website, category }) {
+  // Card images are pre-resized WebP (scripts/optimize-images.py):
+  // <name>.webp is max 800px wide, <name>-400.webp is max 400px wide.
+  const smallImage = image ? image.replace(/\.webp$/i, '-400.webp') : image;
+  const srcSet = image && smallImage !== image
+    ? `${smallImage} 400w, ${image} 800w`
+    : undefined;
+
   return (
     <Card className="restaurant-card">
-      <Card.Img variant="top" src={image} alt={`${name} restaurant at Ridgeway Plaza`} />
+      <Card.Img
+        variant="top"
+        src={image}
+        srcSet={srcSet}
+        sizes="(max-width: 550px) 100vw, (max-width: 900px) 50vw, 400px"
+        width="400"
+        height="180"
+        loading="lazy"
+        decoding="async"
+        alt={`${name} restaurant at Ridgeway Plaza`}
+      />
       {category && <Badge variant="warning" className="category-badge">{category}</Badge>}
       <Card.Body>
         <Card.Title className='name'>{name}</Card.Title>
