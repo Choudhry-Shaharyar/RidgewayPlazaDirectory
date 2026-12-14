@@ -242,9 +242,16 @@ function RestaurantGrid() {
         </div>
 
         {isLoading ? (
-          <div className="loading-container">
+          <div className="loading-container" aria-busy="true">
             <div className="loading-spinner"></div>
             <p>Loading restaurants...</p>
+            {/* Skeleton cards reserve roughly the loaded grid's height so
+                the map/footer below do not jump when data lands (CLS). */}
+            <div className="restaurant-grid skeleton-grid" aria-hidden="true">
+              {Array.from({ length: 6 }).map((_, i) => (
+                <div key={i} className="skeleton-card" />
+              ))}
+            </div>
           </div>
         ) : filteredRestaurants.length === 0 ? (
           <div className="empty-state">
