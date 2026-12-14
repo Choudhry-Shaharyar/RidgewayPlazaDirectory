@@ -9,7 +9,7 @@ function NavigationBar() {
     <nav className="navbar navbar-expand-lg" id="navbar">
       <div className="container">
         <div className='logo-container'>
-          <img src={logo} alt="Ridgeway Plaza Directory Logo" className="logo" />
+          <img src={logo} alt="Ridgeway Plaza Directory Logo" className="logo" width={200} height={200} />
           <span className="logo-text">Ridgeway Plaza Directory</span>
         </div>
 
