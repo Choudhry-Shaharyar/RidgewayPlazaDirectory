@@ -14,14 +14,18 @@
 /* ===== Landing Page ===== */
 .landing-page {
   position: relative;
+  /* svh = small viewport height: stable while mobile browser chrome
+     shows/hides on scroll, unlike 100vh which resizes and shifts the
+     whole page below the hero (mobile CLS). vh first as fallback. */
   height: 100vh;
+  height: 100svh;
   background-image:
     linear-gradient(135deg,
       rgba(252, 182, 0, 0.7) 0%,
       rgba(245, 158, 11, 0.55) 30%,
       rgba(139, 92, 42, 0.5) 70%,
       rgba(70, 45, 20, 0.65) 100%),
-    url("../assets/background_image.webp");
+    url("/background_image.webp") /* same file as public/background_image.webp; served from public/ so index.html can preload the exact URL the CSS uses */;
   background-size: cover;
   background-position: center;
   overflow: hidden;
@@ -87,6 +91,8 @@
 
 .logo {
   height: 55px;
+  width: auto;
+  aspect-ratio: 1 / 1; /* logo-rp.png is 200x200; reserve its box pre-load */
   margin-right: 12px;
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
   transition: transform 0.3s ease;
@@ -351,8 +357,10 @@
 
   .hero-section {
     padding-top: 70px;
-    min-height: 100svh;
-    height: 100svh;
+    /* No own viewport height: .landing-page (100svh) already sizes the
+       hero. A nested 100svh + 70px padding overflowed that box. */
+    min-height: 0;
+    height: auto;
     display: flex;
     align-items: center;
     justify-content: center;
