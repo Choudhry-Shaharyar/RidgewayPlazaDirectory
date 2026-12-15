@@ -25,7 +25,7 @@
       rgba(245, 158, 11, 0.55) 30%,
       rgba(139, 92, 42, 0.5) 70%,
       rgba(70, 45, 20, 0.65) 100%),
-    url("/background_image.webp") /* same file as public/background_image.webp; served from public/ so index.html can preload the exact URL the CSS uses */;
+    url("/background_image.webp");
   background-size: cover;
   background-position: center;
   overflow: hidden;
