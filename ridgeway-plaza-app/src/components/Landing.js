@@ -5,7 +5,12 @@ import './Landing.css';
 
 function Landing() {
   return (
-    <div className="landing-page">
+    <div
+      className="landing-page"
+      style={{
+        backgroundImage: `linear-gradient(135deg, rgba(252, 182, 0, 0.7) 0%, rgba(245, 158, 11, 0.55) 30%, rgba(139, 92, 42, 0.5) 70%, rgba(70, 45, 20, 0.65) 100%), url(${process.env.PUBLIC_URL}/background_image.webp)`,
+      }}
+    >
       <div className="overlay">
         <div className='space'></div>
 

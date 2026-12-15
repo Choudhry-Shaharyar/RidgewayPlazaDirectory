@@ -72,6 +72,10 @@
     }
   </style>
 
+  <!-- Hero background (likely mobile LCP element). Landing.css uses this
+       exact public URL, so the preload is not a duplicate download. -->
+  <link rel="preload" href="%PUBLIC_URL%/background_image.webp" as="image" type="image/webp" fetchpriority="high" />
+
   <link rel="apple-touch-icon" href="%PUBLIC_URL%/logonew1.png" />
   <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
 

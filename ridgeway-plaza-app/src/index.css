@@ -1,5 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-
+/* Inter @import removed: it was render-blocking and dead weight.
+   Body text is self-hosted Nunito (see public/index.html @font-face
+   and App.css); the late Inter swap could only shift text. */
 html {
   /* Canvas color only. iOS paints this behind the status bar and in the
      gap an anchor ad opens. Hero and section backgrounds are unchanged. */
@@ -9,9 +10,8 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: 'Nunito', 'Nunito Fallback', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: #fafafa;
