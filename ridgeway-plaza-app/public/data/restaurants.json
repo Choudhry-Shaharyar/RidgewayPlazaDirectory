@@ -897,5 +897,14 @@
     "phone": "(905) 569-7666",
     "website": "https://www.banzcake.ca/",
     "category": "Dessert"
+  },
+  {
+    "id": 101,
+    "name": "Eggless Cake Shop",
+    "address": "3960 Eglinton Ave W #11",
+    "image": "images/EgglessCakeShop.jpg",
+    "phone": "(905) 569-2001",
+    "website": "https://egglesscakeshop.ca/",
+    "category": "Dessert"
   }
 ]
