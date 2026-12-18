@@ -906,5 +906,14 @@
     "phone": "(905) 569-2001",
     "website": "https://egglesscakeshop.ca/",
     "category": "Dessert"
+  },
+  {
+    "id": 102,
+    "name": "Sumaq Express",
+    "address": "3920 Eglinton Ave W #27",
+    "image": "images/SumaqExpress.jpg",
+    "phone": "(905) 569-3999",
+    "website": "https://sumaqrestaurant.ca/sumaq-express-mississauga/",
+    "category": "Middle Eastern"
   }
 ]
