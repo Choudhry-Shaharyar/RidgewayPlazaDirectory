@@ -398,7 +398,7 @@
     "id": 45,
     "name": "Dumpling Oasis",
     "address": "3970 Eglinton Ave W #7",
-    "image": "images/DumplingOasis.jpg",
+    "image": "images/DumplingOasis.webp",
     "phone": "(905) 820-0760",
     "website": "",
     "category": "Chinese"
@@ -902,7 +902,7 @@
     "id": 101,
     "name": "Eggless Cake Shop",
     "address": "3960 Eglinton Ave W #11",
-    "image": "images/EgglessCakeShop.jpg",
+    "image": "images/EgglessCakeShop.webp",
     "phone": "(905) 569-2001",
     "website": "https://egglesscakeshop.ca/",
     "category": "Dessert"
@@ -911,7 +911,7 @@
     "id": 102,
     "name": "Sumaq Express",
     "address": "3920 Eglinton Ave W #27",
-    "image": "images/SumaqExpress.jpg",
+    "image": "images/SumaqExpress.webp",
     "phone": "(905) 569-3999",
     "website": "https://sumaqrestaurant.ca/sumaq-express-mississauga/",
     "category": "Middle Eastern"

@@ -21,7 +21,7 @@
   text-decoration: none;
   font-size: 15px;
   font-weight: 500;
-  transition: all 0.2s ease;
+  transition: transform, opacity, box-shadow, background-color, border-color, color 0.2s ease;
 }
 
 .footer .email:hover {
@@ -33,7 +33,7 @@
 }
 
 .call-to-action p {
-  color: #777777;
+  color: #595959;
   margin-bottom: 16px;
   font-size: 14px;
   line-height: 1.5;
@@ -48,7 +48,7 @@
   font-weight: 600;
   font-size: 14px;
   border-radius: 8px;
-  transition: all 0.2s ease;
+  transition: transform, opacity, box-shadow, background-color, border-color, color 0.2s ease;
 }
 
 .cta-button:hover {
@@ -59,10 +59,6 @@
   text-decoration: none;
 }
 
-.footer-logo {
-  opacity: 0.6;
-  margin-bottom: 8px;
-}
 
 .footer-bottom {
   display: flex;
@@ -76,7 +72,7 @@
 }
 
 .privacy-link {
-  color: #888;
+  color: #595959;
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
@@ -87,11 +83,6 @@
   color: #1a1a1a;
 }
 
-.footer-copyright {
-  color: #999999;
-  font-size: 12px;
-  margin-top: 16px;
-}
 
 .footer-mobile-line {
   display: none;
@@ -107,9 +98,14 @@
     max-width: none;
   }
 
-  .call-to-action,
-  .footer-bottom {
+  .call-to-action {
     display: none;
+  }
+
+  .footer-bottom {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 8px;
   }
 
   .footer-mobile-line {

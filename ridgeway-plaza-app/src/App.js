@@ -14,10 +14,14 @@ function App() {
 
   return (
     <div className="App">
-      <NavigationBar />
-      <Landing />
-      <RestaurantGrid />
-      <InteractiveMap />
+      <header>
+        <NavigationBar />
+      </header>
+      <main>
+        <Landing />
+        <RestaurantGrid />
+        <InteractiveMap />
+      </main>
       <Footer />
     </div>
   );

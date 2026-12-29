@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import RestaurantCard from './RestaurantCard';
 import './RestaurantCard.css';
 
@@ -79,9 +79,10 @@ function RestaurantGrid() {
   };
 
   const handleSearchTermChange = (event) => {
+    // No scroll here: firing the scroll animation on every keystroke
+    // causes jank and fights the on-screen keyboard on mobile.
     setSearchTerm(event.target.value);
     setCurrentPage(1);
-    scrollToTop();
   };
 
   const clearFilters = () => {
@@ -90,21 +91,36 @@ function RestaurantGrid() {
     setCurrentPage(1);
   };
 
-  useEffect(() => {
+  const [loadError, setLoadError] = useState(false);
+
+  const loadRestaurants = useCallback(() => {
     setIsLoading(true);
-    fetch('data/restaurants.json')
-      .then(response => response.json())
+    setLoadError(false);
+    const controller = new AbortController();
+    fetch(`${process.env.PUBLIC_URL}/data/restaurants.json`, { signal: controller.signal })
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
       .then(data => {
         setRestaurants(data);
         setIsLoading(false);
       })
       .catch(error => {
+        if (error.name === 'AbortError') return;
         console.error('Error fetching restaurants:', error);
+        setLoadError(true);
         setIsLoading(false);
       });
+    return () => controller.abort();
   }, []);
 
-  const cuisines = ['All Categories', 'Afghan', 'American', 'Cafe', 'Chinese', 'Dessert', 'Lounge', 'Mexican', 'Middle Eastern', 'Peruvian', 'Somali', 'South Asian'];
+  useEffect(() => loadRestaurants(), [loadRestaurants]);
+
+  const cuisines = useMemo(
+    () => ['All Categories', ...Array.from(new Set(restaurants.map(r => r.category).filter(Boolean))).sort()],
+    [restaurants]
+  );
 
   const filteredRestaurants = restaurants.filter(restaurant => {
     const matchesSearchTerm = searchTerm.length === 0 || restaurant.name.toLowerCase().includes(searchTerm.toLowerCase());
@@ -113,7 +129,7 @@ function RestaurantGrid() {
   });
 
   const totalPages = Math.ceil(filteredRestaurants.length / itemsPerPage);
-  const startIndex = (currentPage - 1) * itemsPerPage;
+  const startIndex = (Math.min(currentPage, Math.max(totalPages, 1)) - 1) * itemsPerPage;
   const endIndex = Math.min(startIndex + itemsPerPage, filteredRestaurants.length);
   const visibleRestaurants = filteredRestaurants.slice(startIndex, endIndex);
 
@@ -176,6 +192,8 @@ function RestaurantGrid() {
   // time so pagination does not start downloading from cold on click.
   useEffect(() => {
     if (isLoading || currentPage >= totalPages) return undefined;
+    const connection = navigator.connection;
+    if (connection && (connection.saveData || /2g/.test(connection.effectiveType || ''))) return undefined;
 
     const nextImages = filteredRestaurants
       .slice(currentPage * itemsPerPage, (currentPage + 1) * itemsPerPage)
@@ -205,14 +223,13 @@ function RestaurantGrid() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isLoading, currentPage, totalPages, restaurants, searchTerm, selectedCuisine]);
 
-  if (currentPage > totalPages && totalPages !== 0) {
-    setCurrentPage(1);
-  }
+  // Clamp instead of setState during render when filters shrink the list.
+  const safePage = totalPages === 0 ? 1 : Math.min(currentPage, totalPages);
 
   return (
     <div className="content-container">
       <div className="search-container" id='restaurants'>
-        <div className='msg'>Find Restaurants & Order Now!</div>
+        <h2 className='msg'>Find Restaurants &amp; Order Now!</h2>
         <input
           type="text"
           placeholder="Search restaurants..."
@@ -224,9 +241,9 @@ function RestaurantGrid() {
       </div>
       <div ref={restaurantGridRef} className='grid-and-filter-container'>
         <div className="filter-container">
-          <div className='choose'>CHOOSE CATEGORY</div>
-          <label>
+          <label className='choose' htmlFor="cuisine-select">CHOOSE CATEGORY</label>
             <select
+              id="cuisine-select"
               value={selectedCuisine}
               onChange={handleCuisineChange}
               className="cuisine-dropdown"
@@ -238,7 +255,6 @@ function RestaurantGrid() {
                 </option>
               ))}
             </select>
-          </label>
         </div>
 
         {isLoading ? (
@@ -248,10 +264,18 @@ function RestaurantGrid() {
             {/* Skeleton cards reserve roughly the loaded grid's height so
                 the map/footer below do not jump when data lands (CLS). */}
             <div className="restaurant-grid skeleton-grid" aria-hidden="true">
-              {Array.from({ length: 6 }).map((_, i) => (
+              {Array.from({ length: 18 }).map((_, i) => (
                 <div key={i} className="skeleton-card" />
               ))}
             </div>
+          </div>
+        ) : loadError ? (
+          <div className="empty-state">
+            <h3>Couldn't load restaurants</h3>
+            <p>Check your connection and try again.</p>
+            <button className="clear-filters-btn" onClick={loadRestaurants}>
+              Retry
+            </button>
           </div>
         ) : filteredRestaurants.length === 0 ? (
           <div className="empty-state">
@@ -275,17 +299,17 @@ function RestaurantGrid() {
         <div className="pagination">
           <button
             className="pagination-btn"
-            onClick={() => goToPage(currentPage === 1 ? totalPages : currentPage - 1)}
-            disabled={currentPage === 1}
+            onClick={() => goToPage(safePage - 1)}
+            disabled={safePage === 1}
             aria-label="Previous page"
           >
             {'<'}
           </button>
-          <span className='pagination-info'>Page {currentPage} of {totalPages}</span>
+          <span className='pagination-info'>Page {safePage} of {totalPages}</span>
           <button
             className="pagination-btn"
-            onClick={() => goToPage(currentPage === totalPages ? 1 : currentPage + 1)}
-            disabled={currentPage === totalPages}
+            onClick={() => goToPage(safePage + 1)}
+            disabled={safePage === totalPages}
             aria-label="Next page"
           >
             {'>'}
