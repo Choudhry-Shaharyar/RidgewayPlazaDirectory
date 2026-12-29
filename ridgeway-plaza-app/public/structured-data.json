@@ -27,7 +27,7 @@
             },
             "contactPoint": {
                 "@type": "ContactPoint",
-                "email": "ridgewayplazaeats@gmail.com",
+                "email": "ridgewayplazadirectory@gmail.com",
                 "contactType": "customer service"
             }
         },
@@ -39,7 +39,7 @@
                 "Erin Mills Centre",
                 "Ridgeway Plaza Mississauga"
             ],
-            "description": "A premier food destination featuring over 70 restaurants in Mississauga, Ontario, Canada.",
+            "description": "A premier food destination featuring over 100 restaurants in Mississauga, Ontario, Canada.",
             "url": "https://www.ridgewayplazaeats.com",
             "address": {
                 "@type": "PostalAddress",
@@ -71,7 +71,7 @@
             "@type": "ItemList",
             "name": "Restaurants at Ridgeway Plaza",
             "description": "Directory of restaurants at Ridgeway Plaza in Mississauga",
-            "numberOfItems": 70,
+            "numberOfItems": 102,
             "itemListElement": [
                 {
                     "@type": "ListItem",

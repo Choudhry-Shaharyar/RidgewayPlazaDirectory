@@ -23,12 +23,18 @@ function RestaurantCard({ name, address, image, phone, website, category }) {
         decoding="async"
         alt={`${name} restaurant at Ridgeway Plaza`}
       />
-      {category && <Badge variant="warning" className="category-badge">{category}</Badge>}
+      {category && <Badge bg="warning" className="category-badge">{category}</Badge>}
       <Card.Body>
-        <Card.Title className='name'>{name}</Card.Title>
+        <Card.Title as="h3" className='name'>{name}</Card.Title>
         <Card.Text className='address'>{address}</Card.Text>
-        <Card.Text>{phone}</Card.Text>
-        <Button variant="dark" href={website} target="_blank" className="btn-website">Go to Website</Button>
+        {phone && (
+          <Card.Text>
+            {phone}
+          </Card.Text>
+        )}
+        {website && (
+          <Button variant="dark" href={website} target="_blank" rel="noopener noreferrer" className="btn-website">Go to Website</Button>
+        )}
       </Card.Body>
     </Card>
   );

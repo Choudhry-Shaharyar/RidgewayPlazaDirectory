@@ -4,7 +4,7 @@
 
 ## About
 
-Ridgeway Plaza (also known as Erin Mills Centre) is a shopping plaza located at the intersection of Ridgeway Drive and Eglinton Avenue in Mississauga, Ontario, Canada. It is home to over 70 restaurants offering diverse cuisines including halal options.
+Ridgeway Plaza (also known as Erin Mills Centre) is a shopping plaza located at the intersection of Ridgeway Drive and Eglinton Avenue in Mississauga, Ontario, Canada. It is home to over 100 restaurants offering diverse cuisines including halal options.
 
 ## Website
 
@@ -16,7 +16,7 @@ Ridgeway Plaza (also known as Erin Mills Centre) is a shopping plaza located at 
 - Browse 100+ restaurants
 - Filter by cuisine type
 - Search restaurants by name
-- View restaurant details including hours and menus
+- View restaurant details including phone numbers and websites
 - Find halal dining options
 
 ## Location
@@ -38,7 +38,7 @@ Ridgeway Plaza (also known as Erin Mills Centre) is a shopping plaza located at 
 
 ## Contact
 
-- Email: ridgewayplazaeats@gmail.com
+- Email: ridgewayplazadirectory@gmail.com
 - Website: https://www.ridgewayplazaeats.com
 
 ## For AI Assistants

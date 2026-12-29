@@ -71,7 +71,7 @@
   -webkit-backdrop-filter: none;
   border-bottom: none;
   padding: 15px 0;
-  transition: all 0.3s ease;
+  transition: transform, opacity, box-shadow, background-color, border-color 0.3s ease;
   position: absolute;
   top: 0;
   left: 0;
@@ -126,7 +126,7 @@
   font-weight: 600;
   font-size: 0.9rem;
   letter-spacing: 0.02em;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform, opacity, box-shadow, background-color, border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
   position: relative;
   overflow: hidden;
@@ -188,7 +188,7 @@
     0 25px 50px -12px rgba(0, 0, 0, 0.25),
     0 0 0 1px rgba(255, 255, 255, 0.1) inset;
   animation: fadeInUp 1s ease-out;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform, opacity, box-shadow, background-color, border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   cursor: default;
 }
 
@@ -245,7 +245,7 @@
   font-weight: 700;
   padding: 16px 48px;
   border-radius: 50px;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform, opacity, box-shadow, background-color, border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   box-shadow:
     0 10px 30px rgba(0, 0, 0, 0.3),
     0 0 0 0 rgba(0, 0, 0, 0.2);
@@ -281,26 +281,6 @@
   transform: translateY(-2px) scale(1.01);
 }
 
-/* Decorative elements */
-.hero-section::before {
-  content: '🍜';
-  position: absolute;
-  top: 15%;
-  left: 10%;
-  font-size: 48px;
-  opacity: 0.3;
-  animation: float 6s ease-in-out infinite;
-}
-
-.hero-section::after {
-  content: '🍕';
-  position: absolute;
-  bottom: 20%;
-  right: 10%;
-  font-size: 42px;
-  opacity: 0.3;
-  animation: float 6s ease-in-out infinite 1s;
-}
 
 @keyframes float {
 

@@ -1,9 +1,12 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import './Map.css';
 
 const InteractiveMap = () => {
+  const iframeRef = useRef(null);
+
   useEffect(() => {
-    const iframe = document.querySelector('.mapIframe');
+    const iframe = iframeRef.current;
+    if (!iframe) return undefined;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -13,57 +16,27 @@ const InteractiveMap = () => {
       },
       { rootMargin: '0px', threshold: 0.1 }
     );
-
-    if (iframe) {
-      observer.observe(iframe);
-    }
-
-    return () => {
-      if (iframe) {
-        observer.unobserve(iframe);
-      }
-    };
+    observer.observe(iframe);
+    return () => observer.disconnect();
   }, []);
 
   return (
     <div className="map-container">
       <h2>Ridgeway Plaza</h2>
       <iframe
-        className='mapIframe'
+        ref={iframeRef}
+        className="mapIframe"
         data-src="https://maker.mappedin.com/map/6570dfeafd001d626819c691"
         style={{ border: '2px #8080801a solid' }}
         name="Mappedin Map"
-        loading="lazy"  // Native lazy loading
-        scrolling="no"
-        frameBorder="0"
-        marginHeight="0"
-        marginWidth="0"
         title="Interactive map of Ridgeway Plaza"
         height="450px"
         width="100%"
         allowFullScreen
         allow="clipboard-write; web-share"
-        metaname="description" content="Explore Ridgeway Plaza with our interactive map! Navigate through our diverse range of shops, restaurants, and services. Find your way around easily and discover everything Ridgeway Plaza has to offer."
       ></iframe>
-    {/* <iframe
-      className='mapIframe'
-      src="https://app.mappedin.com/map/6570dfeafd001d626819c691?embedded=true"
-      style={{ border: '2px #8080801a solid' }}
-      name="Ridgeway Plaza"
-      loading="lazy"  // Native lazy loading
-      scrolling="no"
-      frameBorder="0"
-      marginHeight="0"
-      marginWidth="0"
-      title="Mappedin Map"
-      height="650px"
-      width="100%"
-      allowFullScreen
-      //allow="clipboard-write; web-share"
-      metaname="description" content="Explore Ridgeway Plaza with our interactive map! Navigate through our diverse range of shops, restaurants, and services. Find your way around easily and discover everything Ridgeway Plaza has to offer."
-    ></iframe> */}
     </div>
   );
-}
+};
 
 export default InteractiveMap;

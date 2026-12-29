@@ -1,5 +1,6 @@
 import React from 'react';
 import './Footer.css'; // Import the CSS file for styling
+import { NEWSLETTER_URL } from '../constants';
 
 const Footer = () => {
   return (
@@ -9,10 +10,10 @@ const Footer = () => {
           <div className="call-to-action">
             <p>Subscribe to our newsletter for the latest updates, deals, and restaurant news.</p>
             <a
-              href="https://ridgewayplazaeats.substack.com/subscribe?next=https%3A%2F%2Fsubstack.com%2F%40ridgewayplazaeats&utm_source=profile-page&utm_medium=web&utm_campaign=substack_profile&just_signed_up=true"
+              href={NEWSLETTER_URL}
               className="cta-button"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               Subscribe Now
             </a>
@@ -26,9 +27,9 @@ const Footer = () => {
           </div>
           <a
             className="footer-mobile-line"
-            href="https://ridgewayplazaeats.substack.com/subscribe?next=https%3A%2F%2Fsubstack.com%2F%40ridgewayplazaeats&utm_source=profile-page&utm_medium=web&utm_campaign=substack_profile&just_signed_up=true"
+            href={NEWSLETTER_URL}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             Subscribe to our newsletter for the latest updates
           </a>
