@@ -29,7 +29,7 @@ function RestaurantCard({ name, address, image, phone, website, category }) {
         <Card.Text className='address'>{address}</Card.Text>
         {phone && (
           <Card.Text>
-            <a href={`tel:${phone.replace(/[^+\d]/g, '')}`} className="phone-link">{phone}</a>
+            {phone}
           </Card.Text>
         )}
         {website && (
