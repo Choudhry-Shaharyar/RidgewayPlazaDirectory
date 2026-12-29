@@ -23,7 +23,7 @@ function RestaurantCard({ name, address, image, phone, website, category }) {
         decoding="async"
         alt={`${name} restaurant at Ridgeway Plaza`}
       />
-      {category && <Badge bg="warning" text="dark" className="category-badge">{category}</Badge>}
+      {category && <Badge bg="warning" className="category-badge">{category}</Badge>}
       <Card.Body>
         <Card.Title as="h3" className='name'>{name}</Card.Title>
         <Card.Text className='address'>{address}</Card.Text>
